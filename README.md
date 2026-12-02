@@ -1,2 +1,2 @@
 
-# Dynamom-tre<!doctype html>
+# Dynamom-tre
